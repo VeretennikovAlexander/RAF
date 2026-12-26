@@ -1,4 +1,6 @@
-﻿Optimal parameters of a relevance calculation function in proximity full-text search, a firefly approach
+﻿Supplementary package
+
+Optimal parameters of a relevance calculation function in proximity full-text search, a firefly approach
 
 Поиск оптимальных параметров функции расчета релевантности при полнотекстовом поиске с учетом расстояния с помощью алгоритма Firefly
 
